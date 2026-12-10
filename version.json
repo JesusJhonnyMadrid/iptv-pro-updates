@@ -1,0 +1,7 @@
+{
+    "apkUrl":  "https://github.com/JesusJhonnyMadrid/iptv-pro-updates/releases/download/v0.2.4/IPTV-PRO-v0.2.4.apk",
+    "mandatory":  false,
+    "versionCode":  6,
+    "version":  "0.2.4",
+    "notes":  "Seguridad reforzada, firma fija de producción y actualizaciones automáticas OTA."
+}
