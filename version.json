@@ -1,7 +1,7 @@
 {
-    "apkUrl":  "https://github.com/JesusJhonnyMadrid/iptv-pro-updates/releases/download/v0.2.7/IPTV-PRO-v0.2.7.apk",
+    "apkUrl":  "https://github.com/JesusJhonnyMadrid/iptv-pro-updates/releases/download/v0.2.8/IPTV-PRO-v0.2.8.apk",
     "mandatory":  false,
-    "versionCode":  9,
-    "version":  "0.2.7",
-    "notes":  "Ícono TV en Vivo más cuadrado y elegante, Speed Test reparado para cable Ethernet, aviso Modo de conexión sin bordes con ícono RJ45 y avisos de error más lentos."
+    "versionCode":  10,
+    "version":  "0.2.8",
+    "notes":  "Acceso directo en Configuración para activar el permiso de instalar apps desconocidas con 1 clic y estado en vivo."
 }
